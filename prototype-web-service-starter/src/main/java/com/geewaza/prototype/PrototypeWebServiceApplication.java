@@ -30,7 +30,6 @@ public class PrototypeWebServiceApplication {
             protocol,
             env.getProperty("server.port"),
             env.getActiveProfiles());
-
     }
 
 }

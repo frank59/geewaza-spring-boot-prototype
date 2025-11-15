@@ -5,3 +5,16 @@ spring:
     name: spring-boot-prototype
   profiles:
     active: dev
+
+# springdoc-openapi项目配置
+springdoc:
+  group-configs:
+    - group: 'default'
+      paths-to-match: '/**'
+      packages-to-scan: com.geewaza.prototype.adapter.web
+
+knife4j:
+  setting:
+    language: zh_cn
+  enable: true
+  production: true

@@ -33,6 +33,7 @@
     <lombok.version>1.18.42</lombok.version>
     <jasypt.version>3.0.4</jasypt.version>
     <log4j2.version>2.25.2</log4j2.version>
+    <knife4j.version>4.4.0</knife4j.version>
   </properties>
 
   <dependencyManagement>
@@ -66,6 +67,11 @@
         <groupId>org.apache.logging.log4j</groupId>
         <artifactId>log4j-core</artifactId>
         <version>${log4j2.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>com.github.xiaoymin</groupId>
+        <artifactId>knife4j-openapi3-jakarta-spring-boot-starter</artifactId>
+        <version>${knife4j.version}</version>
       </dependency>
     </dependencies>
   </dependencyManagement>
