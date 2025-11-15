@@ -5,6 +5,14 @@ spring:
     name: spring-boot-prototype
   profiles:
     active: dev
+  servlet:
+    multipart:
+      max-file-size: "100MB"
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: ${MYSQL_USER:root}
+    password: ${MYSQL_PWD:password}
+    url: ${MYSQL_URL:jdbc:mysql://127.0.0.1:3306/db}
 
 # springdoc-openapi项目配置
 springdoc:

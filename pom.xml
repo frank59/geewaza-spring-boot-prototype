@@ -19,6 +19,7 @@
   <modules>
     <module>prototype-web-service-starter</module>
     <module>prototype-architecture</module>
+    <module>prototype-system</module>
   </modules>
   <properties>
     <java.version>17</java.version>
@@ -34,6 +35,9 @@
     <jasypt.version>3.0.4</jasypt.version>
     <log4j2.version>2.25.2</log4j2.version>
     <knife4j.version>4.4.0</knife4j.version>
+    <mybatis-plus.version>3.5.5</mybatis-plus.version>
+    <mysql-connection.version>9.5.0</mysql-connection.version>
+    <mybatis-spring.version>3.0.4</mybatis-spring.version>
   </properties>
 
   <dependencyManagement>
@@ -53,11 +57,7 @@
         <artifactId>jasypt-spring-boot-starter</artifactId>
         <version>${jasypt.version}</version>
       </dependency>
-      <dependency>
-        <groupId>com.geewaza</groupId>
-        <artifactId>prototype-architecture</artifactId>
-        <version>${revision}</version>
-      </dependency>
+
       <dependency>
         <groupId>org.apache.logging.log4j</groupId>
         <artifactId>log4j-slf4j2-impl</artifactId>
@@ -73,6 +73,41 @@
         <artifactId>knife4j-openapi3-jakarta-spring-boot-starter</artifactId>
         <version>${knife4j.version}</version>
       </dependency>
+      <dependency>
+        <groupId>com.mysql</groupId>
+        <artifactId>mysql-connector-j</artifactId>
+        <version>${mysql-connection.version}</version>
+      </dependency>
+      <!-- mybatis-plus -->
+      <dependency>
+        <groupId>com.baomidou</groupId>
+        <artifactId>mybatis-plus-boot-starter</artifactId>
+        <version>${mybatis-plus.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>org.mybatis</groupId>
+        <artifactId>mybatis-spring</artifactId>
+        <version>${mybatis-spring.version}</version>
+      </dependency>
+
+      <!-- prototype -->
+      <dependency>
+        <groupId>com.geewaza</groupId>
+        <artifactId>prototype-architecture</artifactId>
+        <version>${revision}</version>
+      </dependency>
+      <dependency>
+        <groupId>com.geewaza</groupId>
+        <artifactId>prototype-system</artifactId>
+        <version>${revision}</version>
+      </dependency>
+      <dependency>
+        <groupId>com.geewaza</groupId>
+        <artifactId>prototype-web-service-starter</artifactId>
+        <version>${revision}</version>
+      </dependency>
+      <!-- prototype -->
+
     </dependencies>
   </dependencyManagement>
 
